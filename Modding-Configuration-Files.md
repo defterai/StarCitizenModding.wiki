@@ -1,3 +1,8 @@
+# Configuration File
+
+Modding configuration file `config.xml` - additional XML file used to configure modding core.
+It should be placed in `data` folder only and can be removed only in case need base core functionality.
+
 # Sections
 
 ## `Bugfix` section
