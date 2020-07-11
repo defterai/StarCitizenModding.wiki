@@ -8,7 +8,7 @@ List of attributes:
 * `enabled` - Enable this section and all bugfix in it. Possible values: `"true"` / `"false"`
 
 List of entries:
-* `StackCorruption1` - Fix issue with stack corruption in some places if using localization with long text
+* `StackCorruption1` - Fix issue with stack corruption in some places if using localization with long text. Example: `<StackCorruption1 />`
 
 ## `Font` section
 
