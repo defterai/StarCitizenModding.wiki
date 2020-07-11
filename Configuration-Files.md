@@ -45,3 +45,6 @@ Possible values:
 `g_languageAudio` - Defines which language audio files is loaded. By default value match `g_language` setting
 
 Possible values: see `g_language`
+
+Localization files for specific language is loading from `data/sounds/wwise/<language>` folder, where `<language>` is value of `g_languageAudio`
+For `g_language=english` value use different folder name `english(us)`
