@@ -47,4 +47,4 @@ Possible values:
 Possible values: see `g_language`
 
 Localization files for specific language is loading from `data/sounds/wwise/<language>` folder, where `<language>` is value of `g_languageAudio`  
-For `g_language=english` value use different folder name `english(us)`
+For `g_language=english` value game using different folder name - `english(us)`
