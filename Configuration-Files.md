@@ -27,20 +27,20 @@ Possible values: see `g_language`
 Localization files for specific language is loading from `data/Localization/<language>` folder, where `<language>` is value of `g_language`
 
 Possible values:
-* `english`
-* `french` - fr_FR.UTF-8
-* `german` - de_DE.UTF-8
-* `italian`
-* `russian` - ru_RU.UTF-8
-* `polish` - pl_PL.UTF-8
-* `spanish` - es_ES.UTF-8
-* `turkish`
-* `japanese`
-* `czech`
-* `chineset` - zh_TW.UTF-8
-* `hungarian`
-* `korean`
-* `thai`
+* `chineset` - Chinese (Traditional) - Taiwan (zh-TW)
+* `czech` - Czech - Czech Republic (cs-CZ)
+* `english` - English - United States (en-US)
+* `french` - French - France (fr-FR)
+* `german` - German - Germany (de-DE)
+* `hungarian` - Hungarian - Hungary (hu-HU)
+* `italian`  - Italian - Italy (it-IT)
+* `japanese` - Japanese - Japan (ja-JP)
+* `korean` - Korean - Korea (ko-KR)
+* `polish` - Polish - Poland (pl-PL)
+* `russian` - Russian - Russia (ru-RU)
+* `spanish` - Spanish - Spain (es-ES_tradnl)
+* `thai` - Thai - Thailand (th-TH)
+* `turkish` - Turkish - Turkey (tr-TR)
 
 `g_languageAudio` - Defines which language audio files is loaded. By default value match `g_language` setting
 
