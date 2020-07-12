@@ -18,7 +18,7 @@ List of entries:
 ## `Font` section
 
 Section for configure 3D font mapping (inner through font)
-If enabled it should contains all needed code point mappings since it fully replace original game 3D font mapping.
+If enabled it should contains all needed UTF-8 code point mappings since it fully replace original game 3D font mapping.
 
 List of attributes:
 * `enabled` - Enable this section and font mapping in it. Possible values: `"true"` / `"false"`
