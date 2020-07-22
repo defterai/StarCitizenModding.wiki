@@ -6,8 +6,8 @@ Configuration Files:
 
 Localization Guide
 * [[Create Localization GitHub Fork|]]
-* [[Base Localization Package|]]
 * [[Configure Localization Package|]]
+* [[Base Localization Package|]]
 * [[Create and Import 2D Fonts|]]
 * [[Create and Import 3D Fonts|]]
 * [[Translate Game Texts|]]
