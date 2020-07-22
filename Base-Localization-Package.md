@@ -18,6 +18,6 @@ Content of `/data/Localization/english/` folder should be put inside your locali
 where `<language>` is language name which you decide take for localization (same as value of `g_language`)
 3. Apply all changes to modified base package files
 
-### Versions of base localization package
+### Available base localization package versions
 
 **LATEST** - [3.9.1 LIVE]( https://github.com/defterai/StarCitizenModding/tree/original/3_9_1)
