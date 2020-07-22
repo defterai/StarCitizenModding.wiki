@@ -25,3 +25,4 @@ List of attributes:
 
 List of entries:
 * `Letter` - Map UTF-8 code point to group name in 3D font file. Example: `<Letter code="65" name="A" />`
+* `LetterRange` - Map UTF-8 code points to group name in 3D font file. Example: `<LetterRange start_code="65" end_code="70" name="A" />`
