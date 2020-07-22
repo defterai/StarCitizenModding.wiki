@@ -15,7 +15,7 @@ where `<language>` is language name which you decide take for localization (same
 1. Clean modding environment from previous base package files (to reduce scope of work remove only changed files from last base package your are used)
 2. Copy new base package files which was modified by CIG to your modding environment.  
 Content of `/data/Localization/english/` folder should be put inside your localization folder `/data/Localization/<language>/`,  
-where `<language>` is language name which you decide take for localization.
+where `<language>` is language name which you decide take for localization (same as `g_language`)
 3. Apply all changes to modified base package files
 
 ### Latest version of base localization package:
