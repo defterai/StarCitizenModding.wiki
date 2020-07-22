@@ -5,18 +5,19 @@ After each game update you should check for latest version of base package and g
 
 Please note we support only LIVE versions for now (no PTU or evocati)
 
-### Install base package in modding environment:
+### Install base package in modding environment
 1. Copy new base package files which was modified by CIG to your modding environment.  
 Content of `/data/Localization/english/` folder should be put inside your localization folder `/data/Localization/<language>/`,  
 where `<language>` is language name which you decide take for localization (same as `g_language`)
 2. Apply all changes to base package files
 
-### Update base package in modding environment:
+### Update base package in modding environment
 1. Clean modding environment from previous base package files (to reduce scope of work remove only changed files from last base package your are used)
 2. Copy new base package files which was modified by CIG to your modding environment.  
 Content of `/data/Localization/english/` folder should be put inside your localization folder `/data/Localization/<language>/`,  
 where `<language>` is language name which you decide take for localization (same as `g_language`)
 3. Apply all changes to modified base package files
 
-### Latest version of base localization package:
-[3.9.1 LIVE]( https://github.com/defterai/StarCitizenModding/tree/original/3_9_1)
+### Versions of base localization package
+
+**LATEST** - [3.9.1 LIVE]( https://github.com/defterai/StarCitizenModding/tree/original/3_9_1)
