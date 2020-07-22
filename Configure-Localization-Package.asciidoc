@@ -1,0 +1,14 @@
+Configure localization package can be done in two different places.
+
+### Configure game to use your custom language 
+
+Add language configurations to `data/system.ini` 
+
+Example:
+----
+sys_languages=english, russian
+g_language=russian
+g_languageAudio=english
+----
+
+Documentation for [[Game Configuration Files|Game-Configuration-Files]]
