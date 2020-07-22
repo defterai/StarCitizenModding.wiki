@@ -8,7 +8,7 @@ Please note we support only LIVE versions for now (no PTU or evocati)
 ### Install base package in modding environment:
 1. Copy new base package files which was modified by CIG to your modding environment.  
 Content of `/data/Localization/english/` folder should be put inside your localization folder `/data/Localization/<language>/`,  
-where `<language>` is language name which you decide take for localization.
+where `<language>` is language name which you decide take for localization (same as `g_language`)
 2. Apply all changes to base package files
 
 ### Update base package in modding environment:
