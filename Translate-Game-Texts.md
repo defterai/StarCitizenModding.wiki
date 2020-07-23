@@ -19,7 +19,7 @@ Example: `~mission(Location), ~mission(Location3|Address)`
 * Unknown purpose (please not remove them): `@`
 
 Deals with conflicts:
-* For `\n` sequence in game just put additional `\` character before it - '\\n'
+* For `\n` sequence in game just put additional `\` character before it - `\\n`
 * For any format `%s` character sequence in game use second `%` character before it - `%%s`
 
 
