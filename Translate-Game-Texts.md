@@ -20,7 +20,7 @@ Example: `~mission(Location), ~mission(Location3|Address)`
 
 Deals with conflicts:
 * For `\n` sequence in game just put additional `\` character before it - `\\n`
-* For any format `%s` character sequence in game use second `%` character before it - `%%s`
+* For any unnamed format character sequence in game (as example: `%s`) use second `%` character before it - `%%s`
 
 
 There is two way localization of game texts
