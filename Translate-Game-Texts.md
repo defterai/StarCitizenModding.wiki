@@ -31,9 +31,10 @@ There is two way localization of game texts
 1. Convert latest English `global.ini` file to **xlsx** format by `ini-to-xlsx.py` script  
 > python ini-to-xlsx.py global.ini global.xlsx
 2. Import result **xlsx** file inside smartCAT
-2. Translate in smartCAT
-3. Download translation from smartCAT as **xlsx** file
-4. Put in directory with scripts latest English `global.ini` and rename it to `global_ref.ini`
-5. Convert **xlsx** back to **ini** format by `xlsx-to-ini-with-ref.py` script and reference latest
+3. Translate in smartCAT
+4. Download translation from smartCAT as **xlsx** file
+5. Put in directory with scripts latest English `global.ini` and rename it to `global_ref.ini`
+6. Convert **xlsx** back to **ini** format by `xlsx-to-ini-with-ref.py` script and reference latest
 > python xlsx-to-ini-with-ref.py global.xlsx global.ini
-6. In case script report some important issues fix them in smartCAT and repeat steps 3-5
+7. In case script report some important issues fix them in smartCAT and repeat steps 4-6
+8. Copy result `global.ini` to `/data/Localization/<language>/` folder and test in game
