@@ -22,7 +22,18 @@ Deals with conflicts:
 * For `\n` sequence in game just put additional `\` character before it - `\\n`
 * For any unnamed format character sequence in game (as example: `%s`) use second `%` character before it - `%%s`
 
-
 There is two way localization of game texts
 1. Use [Notepad++](https://notepad-plus-plus.org/) or other file editor applications to edit `global.ini` file
 2. Use [smartCAT](https://www.smartcat.ai/) or other online tools for translation of imported `global.ini` file
+
+### Using smartCAT for translation
+
+1. Convert latest English `global.ini` file to **xlsx** format by `ini-to-xlsx.py` script  
+> python ini-to-xlsx.py global.ini global.xlsx
+2. Import result **xlsx** file inside smartCAT
+2. Translate in smartCAT
+3. Download translation from smartCAT as **xlsx** file
+4. Put in directory with scripts latest English `global.ini` and rename it to `global_ref.ini`
+5. Convert **xlsx** back to **ini** format by `xlsx-to-ini-with-ref.py` script and reference latest
+> python ini-to-xlsx.py global.xlsx global.ini
+6. In case script report some important issues fix them in smartCAT and repeat steps 3-5
