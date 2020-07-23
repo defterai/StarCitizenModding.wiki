@@ -8,6 +8,6 @@ Localization Guide
 * [[Create Localization GitHub Fork|]]
 * [[Configure Localization Package|]]
 * [[Base Localization Package|]]
+* [[Translate Game Texts|]]
 * [[Create and Import 2D Fonts|]]
 * [[Create and Import 3D Fonts|]]
-* [[Translate Game Texts|]]
