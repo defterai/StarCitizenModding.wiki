@@ -1,16 +1,16 @@
 ### Location of localization text file
 
-Original english - `/data/Localization/english/global.ini`  
-For other languages - `/data/Localization/<language>/global.ini`
+English language - `/data/Localization/english/global.ini`  
+Other languages - `/data/Localization/<language>/global.ini`
 
 ### Format of localization text file
-Game localization file is key value text file which used [UTF-8](https://en.wikipedia.org/wiki/UTF-8) encoding with [BOM](https://en.wikipedia.org/wiki/Byte_order_mark) in the start.  
+Game localization file is key value text file which used [UTF-8](https://en.wikipedia.org/wiki/UTF-8) encoding with [BOM](https://en.wikipedia.org/wiki/Byte_order_mark) in the file start.  
 Each key is separated from value by `=` character and value separated from next key by [Newline](https://en.wikipedia.org/wiki/Newline) character (in original file used LF: Line Feed, U+000A)
 In scope of localization process should be changed only value part of each line
 
 ### Special character sequences in value
 
-Some sequences of characters are used by game for different purposes (do not translate them)
+Some sequences of characters are used by game for different purposes and should be not translated
 * Special symbols: `\n` - newline
 * Unnamed variables and tags (do not change order or delete them): `%ls`, `%s`, `%S`, `%i`, `%I`, `%u`, `%d`, `%[0-9.]*f`, `<[^>]*>`  
 Example: `%ls, %.*f, %0.0f, <font color="#660099">, </font>, <b>, </b>`
