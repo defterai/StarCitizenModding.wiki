@@ -19,12 +19,12 @@ Example: `~mission(Location), ~mission(Location3|Address)`
 * Unknown purpose (please not remove them): `@`
 
 Deals with conflicts:
-* For `\n` sequence in game just put additional `\` character before it - `\\n`
-* For any unnamed format character sequence in game (as example: `%s`) use second `%` character before it - `%%s`
+* For show `\n` sequence in game just put additional `\` character before it - `\\n`
+* For show any unnamed format character sequence in game (as example: `%s`) use second `%` character before it - `%%s`
 
 There is two way localization of game texts
-1. Use [Notepad++](https://notepad-plus-plus.org/) or other file editor applications to edit `global.ini` file
-2. Use [smartCAT](https://www.smartcat.ai/) or other online tools for translation of imported `global.ini` file
+1. Use [Notepad++](https://notepad-plus-plus.org/) or other file editor applications
+2. Use [smartCAT](https://www.smartcat.ai/) or other online tools for translation of imported file
 
 ### Using smartCAT for translation
 
