@@ -11,3 +11,7 @@ Localization Guide
 * [[Translate Game Texts|]]
 * [[Create and Import 2D Fonts|]]
 * [[Create and Import 3D Fonts|]]
+
+Install Modifications Guide
+* [[With Applications (Simple)|]]
+* [[With Python scripts (Advanced)|]]
