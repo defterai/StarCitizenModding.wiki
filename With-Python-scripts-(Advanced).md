@@ -1,7 +1,7 @@
 ### Benefits
 
 * No need install any applications (just installed Python)
-* Use git with game folder is more for developers 
+* Use git with game folder is more better with develop workflow 
 
 Please note that in case your are use methods below you should check before run `modding-begin.py` that `patcher.bin` file (modding core module) is from trusted source and signed with the same certificate as `patcher.bin` file in this repository.
 
