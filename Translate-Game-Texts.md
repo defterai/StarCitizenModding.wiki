@@ -35,7 +35,7 @@ Before use those Python script below please ensure you are install latest Python
 > python -m pip install xlrd  
 > python -m pip install xlsxwriter
 
-#### Use python scripts to import export from smartCAT
+#### Use python scripts to import/export to/from smartCAT
 1. Convert latest English `global.ini` file to **xlsx** format by `ini-to-xlsx.py` script  
 > python ini-to-xlsx.py global.ini global.xlsx
 2. Import result **xlsx** file inside smartCAT
