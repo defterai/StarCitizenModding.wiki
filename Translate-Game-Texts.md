@@ -35,14 +35,23 @@ Before use those Python script below please ensure you are install latest Python
 > python -m pip install xlrd  
 > python -m pip install xlsxwriter
 
-#### Use python scripts to import/export to/from smartCAT
+#### Import into smartCAT 
 1. Convert latest English `global.ini` file to **xlsx** format by `ini-to-xlsx.py` script  
 > python ini-to-xlsx.py global.ini global.xlsx
 2. Import result **xlsx** file inside smartCAT
 3. Translate in smartCAT
-4. Put in directory with scripts latest English `global.ini` and rename it to `global_ref.ini`
-5. Download translation from smartCAT as **xlsx** file
-6. Convert **xlsx** back to **ini** format by `xlsx-to-ini-with-ref.py` script (it also auto merge `global_ref.ini` with your translation)
+
+#### Export from smartCAT - with merge to latest ini
+1. Put in directory with scripts latest English `global.ini` and rename it to `global_ref.ini`
+2. Download translation from smartCAT as **xlsx** file
+3. Convert **xlsx** back to **ini** format by `xlsx-to-ini-with-ref.py` script (it also auto merge `global_ref.ini` with your translation)
 > python xlsx-to-ini-with-ref.py global.xlsx global.ini
-7. In case script report some important issues fix them in smartCAT and repeat steps 5-6
-8. Copy result `global.ini` to `/data/Localization/<language>/` folder and test in game
+4. In case script report some important issues fix them in smartCAT and repeat steps 2-4
+5. Copy result `global.ini` to `/data/Localization/<language>/` folder and test in game
+
+#### Export from smartCAT - without merge to latest ini (not recommended)
+1. Download translation from smartCAT as **xlsx** file
+2. Convert **xlsx** back to **ini** format by `xlsx-to-ini.py` script
+> python xlsx-to-ini.py global.xlsx global.ini
+3. In case script report some important issues fix them in smartCAT and repeat steps 1-3
+4. Copy result `global.ini` to `/data/Localization/<language>/` folder and test in game
