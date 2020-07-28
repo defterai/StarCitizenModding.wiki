@@ -28,6 +28,14 @@ There is two way localization of game texts
 
 ### Using smartCAT for translation
 
+Before use those Python script below please ensure you are install latest Python 3 with pip (python package manager)  
+
+#### Install required python libraries
+> python -m pip install pandas  
+> python -m pip install xlrd  
+> python -m pip install xlsxwriter
+
+#### Use python scripts to import export from smartCAT
 1. Convert latest English `global.ini` file to **xlsx** format by `ini-to-xlsx.py` script  
 > python ini-to-xlsx.py global.ini global.xlsx
 2. Import result **xlsx** file inside smartCAT
