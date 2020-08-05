@@ -20,5 +20,5 @@ where `<language>` is language name which you decide take for localization (same
 
 ### Available base localization package versions
 
-**LATEST** - [3.10.0 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_10_0)
-[3.9.1 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_9_1)
+**LATEST** - [3.10.0 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_10_0)  
+**OLD** - [3.9.1 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_9_1)
