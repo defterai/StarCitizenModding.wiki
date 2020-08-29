@@ -11,7 +11,7 @@ Localization Guide
 * [[Translate Game Texts|]]
 * [[Create and Import 2D Fonts|]]
 * [[Create and Import 3D Fonts|]]
-* [[Create releases on Github|]]
+* [[Create releases on GitHub|]]
 
 Install Modifications Guide
 * [[With Applications (Simple)|]]
