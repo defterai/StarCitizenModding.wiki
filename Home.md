@@ -1,6 +1,6 @@
 Welcome to the StarCitizenModding wiki!
 
-Configuration Files:
+Configuration Files
 * [[Game Configuration Files|Game-Configuration-Files]]
 * [[Modding Configuration Files|Modding-Configuration-Files]]
 
@@ -16,3 +16,6 @@ Localization Guide
 Install Modifications Guide
 * [[With Applications (Simple)|]]
 * [[With Python scripts (Advanced)|]]
+
+smartCat Guide
+* [[Create project and invite team|]]
