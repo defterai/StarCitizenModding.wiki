@@ -15,6 +15,18 @@ List of attributes:
 List of entries:
 * `StackCorruption1` - Fix issue with stack corruption and game crash in some places (for localization with long texts). Example: `<StackCorruption1 />`
 
+## `Languages` section (core v0.60+)
+
+Section for configure custom languages names for system.cfg `g_language` parameter (use only in case your language is not present in supported by game)  
+Since this configuration is fully overwrite supported list of languages in game please add to it all languages that you are supported (except `english`)  
+You can add up to 13 custom languages with only english letters and numbers in names divided by '_'. Name should be not empty and contains less than 32 characters.
+
+List of attributes:
+* `enabled` - Enable this section and languages custom list. Possible values: `"true"` / `"false"`
+
+List of entries:
+* `Language` - Define custom language name and it locale id [LCID](https://www.science.co.il/language/Locale-codes.php). Example: `<Language name="ukrainian" locale_id="1058" />`
+
 ## `Font` section
 
 Section for configure 3D font mapping (inner through font)
