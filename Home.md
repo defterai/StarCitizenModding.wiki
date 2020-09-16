@@ -18,4 +18,4 @@ Install Modifications Guide
 * [[With Python scripts (Advanced)|]]
 
 smartCAT Guide
-* [[Create smartCAT Project and Invite Team|]]
+* [[Create smartCAT Project|]]
