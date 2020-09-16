@@ -17,5 +17,5 @@ Install Modifications Guide
 * [[With Applications (Simple)|]]
 * [[With Python scripts (Advanced)|]]
 
-smartCat Guide
-* [[Create project and invite team|]]
+smartCAT Guide
+* [[Create Project and Invite Team|]]
