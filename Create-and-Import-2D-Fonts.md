@@ -16,6 +16,7 @@
 
 ## Export game font to TrueType (.ttf) font file
 - Open game file with fonts by Decompiler
-- Search `fonts` section in left panel and expand it
+- Search `fonts` section in left browse panel and expand it
 - Select fonts to export and by right mouse click open popup menu, press `Export selection`
 - Choose export format `TTF` and press `OK` button
+- Select directory for export in dialog and press `Open` button
