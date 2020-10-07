@@ -1,3 +1,7 @@
+# Create and edit fonts
+
+_Work in progress..._
+
 # Import fonts into game files
 
 ## Prepare work environment
