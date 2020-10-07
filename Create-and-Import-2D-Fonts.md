@@ -6,8 +6,8 @@
 
 ## Import TrueType (.ttf) or system fonts into game files
 
-- Open game file with fonts `.swf` and `.gfx` by Decompiler
-- Search `fonts` section in left panel and expand it
+- Open game file with fonts `.swf`/`.gfx` by Decompiler
+- Search `fonts` section in left browse panel and expand it
 - Select font and check in characters list or preview image that all needed glyph is present
 - In case some glyph is missing press `Embed...` button and choose in appeared dialog any installed in system font or font from `.ttf` file 
 - Select which glyph ranges you want to import (please **DO NOT** import all glyph to reduce localization package size)
@@ -19,5 +19,3 @@
 - Search `fonts` section in left panel and expand it
 - Select fonts to export and by right mouse click open popup menu, press `Export selection`
 - Choose export format `TTF` and press `OK` button
-
-
