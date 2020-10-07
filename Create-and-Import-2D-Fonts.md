@@ -2,7 +2,7 @@
 
 _Work in progress..._
 
-# Import fonts into game files
+# Import and export game fonts
 
 ## Prepare work environment
 
