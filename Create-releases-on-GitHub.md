@@ -5,5 +5,5 @@
 As example: 1.0
 4. In `Release title` field write you localization version and version of game for which this release is targeted.  
 Recommended example: 1.0 (3.10.2-LIVE)
-5. In case version is not final set mark in field `This is a pre-release`. Pre-releases would be displayed in update applications only if user select option to show alpha versions.
+5. In case version is not final set mark in field `This is a pre-release`. Pre-releases would be displayed in update applications only if user select option to show alpha versions. You can edit this flag in any time. This is very useful for provide release to limited amount testers and after testing change it type, so everyone can install it.
 6. Press `Publish release` button
