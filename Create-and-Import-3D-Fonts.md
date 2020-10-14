@@ -18,3 +18,14 @@ where:
 - `D:\InnerThought\Orbitron.cga` - path to original game Orbitron.cga, Orbitron.cgam files (both should be in the same directory)
 - `D:\InnerThought\Orbitron.dae` - path to `.dae` file with new glyph
 - `D:\InnerThought\out` - directory where put extended Orbitron.cga, Orbitron.cgam
+
+## Update game 3D font mapping and dimensions
+
+- Open [UTF-8 encoder/decoder](https://mothereff.in/utf-8) and copy all characters needed for your 3d font into `UTF-8-decoded` field 
+- Copy content of `UTF-8-encoded` field to Notepad and save it to extracted modding tools package `scripts` folder as `codepoints.txt`
+- Use Python script from modding tools package `scripts/build-font-config.py` to generate 3D font configurations from `codepoints.txt`
+- Put content of result `scrips/font_map.config.xml` file into localization `data/config.xml` Font mapping node and save it
+- Open glyph dimension configuration file `data/UI/GlyphMetrics/orbitron-light.dat` with `appps/FontDimensionsEditor/FontDimensionsEditor.exe` editor from modding tools package, and save it as xml.
+- Open exported xml from previous step in Notepad and add content from `scrips/font_dim.config.xml` inside it
+- Import modified xml to FontDimensionsEditor and save it as `data/UI/GlyphMetrics/orbitron-light.dat`. 
+- Test in game your 3D font and adjust glyph dimensions inside FontDimensionsEditor
