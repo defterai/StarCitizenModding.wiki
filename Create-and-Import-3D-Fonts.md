@@ -1,3 +1,7 @@
+# Create and edit 3D fonts
+
+_Work in progress..._
+
 # Import 3D fonts into game 
 
 ## Convert 3D font file to .dae
