@@ -31,4 +31,4 @@ where `<language>` is language name which you decide take for localization (same
 
 #### PTU
 
-**LATEST** - [3.11.0 PTU](https://github.com/defterai/StarCitizenModding/tree/original/3_11_0) [[diff from 3.10.2](https://github.com/defterai/StarCitizenModding/compare/original/3_10_2...original/3_11_0)] 
+**LATEST** - [3.11.1 PTU](https://github.com/defterai/StarCitizenModding/tree/original/3_11_1) [[diff from 3.11.0](https://github.com/defterai/StarCitizenModding/compare/original/3_11_0...original/3_11_1)] 
