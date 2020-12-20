@@ -72,5 +72,5 @@ lost_newline = false               ; search for corrupted \n sequence (n was rem
 
 ; split (ini-to-xlsx) or merge (xlsx-to-ini-with-ref) files to workaround smartCAT 50k keys limits
 [split-documents]
-names.ini = Human_First_Names_, Human_Surnames_, Human_Nicknames_  ; specify additional files for upload in smart cat and key prefixes moved to those files
+names.ini = Human_First_Names_, Human_Surnames_, Human_Nicknames_  ; specify additional file names and key prefixes moved to those files
 ```
