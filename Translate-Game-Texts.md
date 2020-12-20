@@ -55,3 +55,22 @@ Before use those Python script below please ensure you are install latest Python
 > python xlsx-to-ini.py global.xlsx global.ini
 3. In case script report some important issues fix them in smartCAT and repeat steps 1-3
 4. Copy result `global.ini` to `/data/Localization/<language>/` folder and test in game
+
+#### Configure convert scripts
+You can configure convert scripts by convert.ini settings file
+
+```ini
+[general]
+allow_outdated_translation = true  ; use not migrated keys in result general.ini if no changes in variables (xlsx-to-ini-with-ref)
+exclude_translate_keys =           ; list of keys divided by , which should be always not translated (xlsx-to-ini-with-ref)
+
+; additional verification's for (xlsx-to-ini-with-ref)
+[verify]
+english_words_mismatch = false     ; search for mismatch of English words between translation and original
+space_before_newline = false       ; search for spaces between newline to reduce file size
+lost_newline = false               ; search for corrupted \n sequence (n was removed)
+
+; split (ini-to-xlsx) or merge (xlsx-to-ini-with-ref) files to workaround smartCAT 50k keys limits
+[split-documents]
+names.ini = Human_First_Names_, Human_Surnames_, Human_Nicknames_  ; specify additional files for upload in smart cat and key prefixes moved to those files
+```
