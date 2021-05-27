@@ -25,7 +25,7 @@ where `<language>` is language name which you decide take for localization (same
 **LATEST** - [3.13.1 PTU](https://github.com/defterai/StarCitizenModding/tree/original/3_13_1) [[diff from 3.13.0](https://github.com/defterai/StarCitizenModding/compare/original/3_13_0...original/3_13_1)]  
 
 **PREVIOUS**:
-[3.13.0 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_13_0) [[diff from 3.12.1](https://github.com/defterai/StarCitizenModding/compare/original/3_12_1...original/3_13_0)] 
+[3.13.0 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_13_0) [[diff from 3.12.1](https://github.com/defterai/StarCitizenModding/compare/original/3_12_1...original/3_13_0)]  
 [3.12.1 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_12_1) [[diff from 3.12.0](https://github.com/defterai/StarCitizenModding/compare/original/3_12_0...original/3_12_1)]  
 [3.12.0 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_12_0) [[diff from 3.11.1](https://github.com/defterai/StarCitizenModding/compare/original/3_11_1...original/3_12_0)]  
 [3.11.1 LIVE](https://github.com/defterai/StarCitizenModding/tree/original/3_11_1) [[diff from 3.11.0](https://github.com/defterai/StarCitizenModding/compare/original/3_11_0...original/3_11_1)]  
