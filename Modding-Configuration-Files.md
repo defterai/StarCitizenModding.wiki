@@ -19,7 +19,7 @@ List of entries:
 
 Section for configure custom languages names for system.cfg `g_language` parameter (use only in case your language is not present in supported by game)  
 Since this configuration is fully overwrite supported list of languages in game please add to it all languages that you are supported (except `english`)  
-You can add up to 13 custom languages with only english letters and numbers in names divided by '_'. Name should be not empty and contains less than 32 characters.
+You can add up to 13 custom languages with only english letters and numbers in names. Name should be not empty and contains less than 32 characters.
 
 List of attributes:
 * `enabled` - Enable this section and languages custom list. Possible values: `"true"` / `"false"`
