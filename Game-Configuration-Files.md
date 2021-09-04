@@ -11,7 +11,8 @@ If you wish to use a specific setting for your game every time, such as `r_displ
 
 ## Configuration variables
 
-`sys_PakPriority` - Order in which game search files. By default `sys_PakPriority=2`
+`sys_PakPriority` - Order in which game search files. By default `sys_PakPriority=2`  
+WARNING: Do not need with core 0.7.1.1+  
 
 Possible values:
 * `0` - search files first in external filesystem and only in case file is missing search in Data.p4k
